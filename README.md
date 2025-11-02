@@ -1,0 +1,2 @@
+# yolo11_segmentation_colored_pole_detection
+Auto-generated repository for yolo11_segmentation_colored_pole_detection
